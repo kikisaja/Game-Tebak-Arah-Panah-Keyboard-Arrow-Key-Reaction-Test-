@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Key Reaction Test 🎯</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 187</span>
+            <h1>🎯 ARROW REACTION TEST</h1>
+            <p>Tekan tombol panah di keyboard sesuai arah yang muncul di layar secepat mungkin!</p>
+        </header>
+
+        <!-- Papan Skor & Timer -->
+        <div class="hud-grid">
+            <div class="hud-box score">
+                <span>Skor</span>
+                <strong id="val-score">0</strong>
+            </div>
+            <div class="hud-box timer">
+                <span>Sisa Waktu</span>
+                <strong id="val-timer">20s</strong>
+            </div>
+            <div class="hud-box best">
+                <span>Rekor</span>
+                <strong id="val-best">0</strong>
+            </div>
+        </div>
+
+        <!-- Arena Panah Utama -->
+        <div class="arrow-stage" id="arrow-stage">
+            <div class="arrow-display" id="arrow-display">🎮</div>
+            <span class="arrow-hint" id="arrow-hint">Klik Mulai atau tekan Spasi</span>
+        </div>
+
+        <!-- Tombol Kontrol Virtual (Untuk HP / Klik Mouse) -->
+        <div class="dpad-grid">
+            <div></div>
+            <button type="button" class="btn-dpad" data-key="ArrowUp">⬆️</button>
+            <div></div>
+            <button type="button" class="btn-dpad" data-key="ArrowLeft">⬅️</button>
+            <button type="button" class="btn-dpad" data-key="ArrowDown">⬇️</button>
+            <button type="button" class="btn-dpad" data-key="ArrowRight">➡️</button>
+        </div>
+
+        <!-- Tombol Mulai / Ulangi -->
+        <button type="button" id="btn-start" class="btn-start">🚀 MULAI MAIN</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
